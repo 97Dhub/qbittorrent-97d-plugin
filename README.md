@@ -1,13 +1,3 @@
-## More 97D Tools & Automation
-
-- **Browser Userscript (JAVDb / JAVBus / JAVLibrary / MissAV / DMM → 97D 1-click magnet)**:
-  [97Dhub/97d-tools](https://github.com/97Dhub/97d-tools) · [Install on SleazyFork](https://sleazyfork.org/zh-CN/scripts/613038)
-- **Stremio Community Addon (24h Popular & Chinese Subs P2P streaming)**:
-  [https://stremio.69r.org/](https://stremio.69r.org/)
-- **Prowlarr & Whisparr / Custom RSS**:
-  Generate a ready-to-paste Prowlarr Cardigann YAML (syncs to **Whisparr**) or custom magnet RSS feed at [https://97d.org/help#feeds](https://97d.org/help?utm_source=github&utm_medium=readme&utm_campaign=qb_plugin#feeds).
-- **Telegram Inline Search**: [@go97d_bot](https://t.me/go97d_bot) · Official Channel [@go97d](https://t.me/go97d)
-
 # 97D Search Plugin for qBittorrent
 
 Official community Nova3 search plugin for **[97D](https://97d.org/)** — a fast, clean public adult BitTorrent index covering Real Life (JAV, Chinese/Domestic, Chinese Subtitled, Western, VR/4K), Art (Anime, Manga, Doujinshi, Games), and AI Generated releases.
@@ -33,6 +23,16 @@ Official community Nova3 search plugin for **[97D](https://97d.org/)** — a fas
    *(Or download [`site_97d.py`](./site_97d.py) and choose **Local file**.)*
 
 > Want Simplified/Traditional Chinese titles by default? Visit https://97d.org/help, switch the site language, and download the localized plugin directly.
+
+## More 97D Tools & Automation
+
+- **Browser Userscript (JAVDb / JAVBus / JAVLibrary / MissAV / DMM → 97D 1-click magnet)**:
+  [97Dhub/97d-tools](https://github.com/97Dhub/97d-tools) · [Install on SleazyFork](https://sleazyfork.org/zh-CN/scripts/613038)
+- **Stremio Community Addon (24h Popular & Chinese Subs P2P streaming)**:
+  [https://stremio.69r.org/](https://stremio.69r.org/)
+- **Prowlarr & Whisparr / Custom RSS**:
+  Generate a ready-to-paste Prowlarr Cardigann YAML (syncs to **Whisparr**) or custom magnet RSS feed at [https://97d.org/help#feeds](https://97d.org/help?utm_source=github&utm_medium=readme&utm_campaign=qb_plugin#feeds).
+- **Telegram Inline Search**: [@go97d_bot](https://t.me/go97d_bot) · Official Channel [@go97d](https://t.me/go97d)
 
 ## License
 
